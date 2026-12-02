@@ -1,6 +1,7 @@
 ---
 title: "Lo declararon ilegalmente excluido de la licitación y el contrato siguió adelante igual"
 seo_title: "Exclusión ilegal de licitación y contrato ya ejecutado"
+seo_description: "La Corte de Santiago confirmó que su exclusión de la licitación fue ilegal, pero el contrato con el adjudicatario siguió: le quedó solo la indemnización."
 description: "La Corte confirmó que la exclusión fue ilegal, pero mantuvo el contrato con el tercero adjudicatario. Al excluido le quedó la indemnización. La lección no es de fondo, es de oportunidad."
 date: "2026-08-26"
 categoria: Jurisprudencia

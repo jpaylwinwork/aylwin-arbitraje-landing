@@ -1,6 +1,7 @@
 ---
 title: "Le terminaron el contrato de obra por incumplimiento, pero el mandante tardó seis meses en aprobarle la modificación: igual puede deber"
 seo_title: "Término del contrato de obra con demora del mandante"
+seo_description: "La Corte de Rancagua mantuvo el término anticipado de una obra de la Junji, pero la condenó a pagar $70 millones por demorar seis meses una modificación."
 description: "La Corte de Rancagua mantuvo el término anticipado de una obra de la Junji porque se probaron tres de las cuatro causales, y aun así condenó al servicio a pagar $70.000.000 por demorar más de seis meses en aprobar la modificación del contrato."
 date: "2026-10-14"
 categoria: Jurisprudencia

@@ -1,6 +1,7 @@
 ---
 title: "Lo que promete en una promesa de compraventa lo obliga aunque no lo escriba"
 seo_title: "Promesa de compraventa: lo prometido obliga sin escribirlo"
+seo_description: "La promesa obliga también a lo no escrito: según la Suprema, la inmobiliaria debía avisar cuándo cumplió lo pactado, aunque ninguna cláusula lo dijera."
 description: "La Corte Suprema confirma que la promesa se extiende a todo lo que emana de la naturaleza de la obligación, aunque no conste en cláusula expresa."
 date: "2026-08-26"
 categoria: Jurisprudencia
