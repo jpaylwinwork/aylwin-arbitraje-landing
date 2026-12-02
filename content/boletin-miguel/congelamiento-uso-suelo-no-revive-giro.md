@@ -1,6 +1,7 @@
 ---
 title: "El \"congelamiento\" de uso de suelo no revive un giro que el plan regulador ya prohibió"
 seo_title: "Congelamiento de uso de suelo y plan regulador"
+seo_description: "El congelamiento del artículo 62 de la LGUC protege lo construido, no una actividad sin permiso: la Corte respaldó a Las Condes al negar un anteproyecto."
 description: "La Corte de Santiago confirma que el artículo 62 de la LGUC protege el volumen ya construido, no el permiso para ejercer una actividad que nunca tuvo permiso."
 date: "2026-09-06"
 categoria: Jurisprudencia

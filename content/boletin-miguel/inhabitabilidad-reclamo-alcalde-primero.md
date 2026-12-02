@@ -1,6 +1,7 @@
 ---
 title: "La Municipalidad declaró inhabitable su edificio: si no reclamó primero ante el alcalde, ya perdió"
 seo_title: "Edificio declarado inhabitable: reclamo previo ante alcalde"
+seo_description: "Sin reclamo previo ante el alcalde, la Corte de Santiago rechazó sin ver el fondo el reclamo contra el decreto que declaró inhabitable un edificio."
 description: "La Corte de Santiago rechazó el reclamo sin mirar el fondo: saltarse la etapa administrativa es, dice el fallo, \"un vicio esencial\"."
 date: "2026-09-30"
 categoria: Jurisprudencia

@@ -1,6 +1,7 @@
 ---
 title: "Por qué el Tribunal de Contratación Pública validó el rechazo de su oferta técnica"
 seo_title: "Oferta técnica rechazada: el criterio del tribunal"
+seo_description: "Las bases pedían una caja recolectora de 17 m³ y la oferta traía 15,4: sumar la tolva no bastó, y el Tribunal de Contratación Pública validó el rechazo."
 description: "Ofertó una caja recolectora de 15,4 metros cúbicos cuando las bases exigían 17: sumar la tolva de carga no le alcanzó para salvar la licitación."
 date: "2026-09-06"
 categoria: Jurisprudencia

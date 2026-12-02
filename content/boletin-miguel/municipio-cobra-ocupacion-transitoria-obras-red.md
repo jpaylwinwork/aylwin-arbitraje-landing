@@ -1,6 +1,7 @@
 ---
 title: "Su empresa abre la calle para tender una red: el municipio puede cobrarle, aunque tenga concesión"
 seo_title: "Abrir la calle para tender redes: cobro municipal"
+seo_description: "El municipio puede cobrar por ocupar la calle mientras una empresa tiende redes, aunque tenga concesión: la Corte Suprema lo confirmó ante Enel."
 description: "La Corte Suprema confirma que el cobro por ocupación transitoria de la vía pública durante los trabajos no es un tributo encubierto ni vulnera la concesión."
 date: "2026-09-30"
 categoria: Jurisprudencia

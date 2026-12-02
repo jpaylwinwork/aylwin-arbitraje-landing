@@ -1,6 +1,7 @@
 ---
 title: "El Estado no puede quedarse con su edificio solo porque cambió quién administra el colegio que funciona ahí"
 seo_title: "Edificio de un colegio: el Estado no puede quedárselo"
+seo_description: "El traspaso de colegios a los SLEP no alcanza a inmuebles arrendados a privados: la Corte acogió la protección y descartó la transferencia del dominio."
 description: "La Corte acoge la protección: el traspaso a los SLEP no alcanza a inmuebles arrendados de propietarios privados. La única vía es la subrogación del contrato de arriendo, no la transferencia forzosa de dominio."
 date: "2026-09-30"
 categoria: Jurisprudencia

@@ -1,6 +1,7 @@
 ---
 title: "Si la adjudicación se demora más de 60 días, el precio de su oferta se puede actualizar"
 seo_title: "Adjudicación tardía: reajuste del precio de la oferta"
+seo_description: "Si la Administración demora más de 60 días en adjudicar, debe actualizar el precio de la oferta antes de firmar, aunque el contrato no sea reajustable."
 description: "Contraloría reitera que la demora atribuible a la Administración obliga a reajustar el valor de la oferta antes de firmar, aunque el contrato sea no reajustable."
 date: "2026-08-26"
 categoria: Jurisprudencia
