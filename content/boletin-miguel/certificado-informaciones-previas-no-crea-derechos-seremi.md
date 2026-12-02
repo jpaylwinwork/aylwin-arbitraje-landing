@@ -1,6 +1,6 @@
 ---
 title: "El certificado de informaciones previas de hace años no le asegura la norma de hoy: la municipalidad cambió el criterio y la Corte la respaldó"
-seo_title: "Certificado de informaciones previas: no crea derechos"
+seo_title: "Informaciones previas antiguas no aseguran la norma de hoy"
 seo_description: "Un certificado de informaciones previas antiguo no asegura la norma de hoy: la Corte validó exigir predios de 40.000 m² a un lote industrial de 11.615 m²."
 description: "Un lote industrial de 11.615 m² quedó en una subzona que exige predios de 40.000 m² y una constructibilidad de 0,2. La Corte de Santiago rechazó el reclamo de ilegalidad el 2 de septiembre de 2026."
 date: "2026-10-15"
