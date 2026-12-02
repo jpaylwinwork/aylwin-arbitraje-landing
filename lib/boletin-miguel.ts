@@ -25,13 +25,13 @@ export type CategoriaBoletin = "Legislación" | "Jurisprudencia" | "Instituciona
 // usa este módulo no tenga que saberlo.
 export { TEMA_LABEL, TEMAS, type TemaBoletin } from "./boletin-temas";
 
-// Tipos de cierre contextual (manual de optimización, 31-10-2026, §2.1). Por
-// ahora solo "inmobiliario": los otros cuatro textos del manual traen el
-// marcador [DURACIÓN], que depende de una decisión pendiente de MAF sobre cuánto
-// dura la primera conversación. Un valor desconocido se ignora y la entrada
-// cierra con el bloque genérico.
-export type CtaTipo = "inmobiliario";
-const CTA_TIPOS: readonly CtaTipo[] = ["inmobiliario"];
+// Tipos de cierre contextual (manual de optimización, 31-10-2026, §2.1). Falta
+// "arbitraje": su texto del manual depende entero del marcador [DURACIÓN] (cuánto
+// dura la primera conversación), decisión pendiente de MAF. En los otros tres se
+// omitió solo esa frase. Un valor desconocido se ignora y la entrada cierra con
+// el bloque genérico.
+export type CtaTipo = "inmobiliario" | "obra_publica" | "licitacion" | "urbanistico";
+const CTA_TIPOS: readonly CtaTipo[] = ["inmobiliario", "obra_publica", "licitacion", "urbanistico"];
 
 // Límites que Google respeta antes de cortar el texto en los resultados.
 const MAX_SEO_TITLE = 60;
@@ -50,6 +50,9 @@ export type EntradaBoletin = {
   seoTitle?: string;
   seoDescription?: string;
   ctaTipo?: CtaTipo;
+  // Mensaje pre-llenado de WhatsApp escrito para la nota. Si falta, el cierre
+  // arma uno con el título.
+  whatsappMensaje?: string;
   date: string;
   categoria: CategoriaBoletin;
   tema?: TemaBoletin;
@@ -123,6 +126,7 @@ export function getEntrada(slug: string): EntradaBoletin | null {
     seoTitle: textoOpcional(data.seo_title),
     seoDescription: textoOpcional(data.seo_description),
     ctaTipo: CTA_TIPOS.includes(data.cta_tipo) ? (data.cta_tipo as CtaTipo) : undefined,
+    whatsappMensaje: textoOpcional(data.whatsapp_mensaje),
     // YAML convierte una fecha sin comillas (date: 2026-07-31) en un objeto
     // Date, no en texto. Se normaliza acá para que el resto del código reciba
     // siempre una cadena ISO: si el objeto llega hasta el JSX, React falla al

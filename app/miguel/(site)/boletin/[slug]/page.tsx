@@ -159,6 +159,7 @@ export default async function EntradaBoletinPage({
           tipo={entrada.ctaTipo}
           slug={entrada.slug}
           tituloNota={entrada.seoTitle ?? entrada.title}
+          mensajeWhatsapp={entrada.whatsappMensaje}
         />
       ) : (
         <MiguelCierreCta />
