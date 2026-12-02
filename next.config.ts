@@ -19,6 +19,10 @@ const nextConfig: NextConfig = {
       // Landings de campaña del estudio, con la misma regla.
       { source: "/arbitraje/:path*", headers: NOINDEX },
       { source: "/reclamo-ilegalidad/:path*", headers: NOINDEX },
+
+      // Fuentes y demás archivos de next/font: Search Console los listaba como
+      // páginas sin indexar. No son páginas; que Google deje de contarlas.
+      { source: "/_next/static/media/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
     ];
   },
 };
