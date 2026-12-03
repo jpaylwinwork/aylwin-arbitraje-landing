@@ -9,6 +9,7 @@ tema: garantias
 fuente: "C.A. de Rancagua, «[Propietarios] con Constructora Pacal S.A.», rol 1.607-2024, sentencia de 11 de septiembre de 2026"
 pilares: ["inmobiliario", "construccion"]
 relacionados: ["vicios-construccion-responsabilidad-vendedor", "defectos-constructivos-plazo-depende-tipo-falla", "vicios-construccion-prescripcion", "lucro-cesante-informe-economico-insuficiente"]
+cta_tipo: inmobiliario
 draft: false
 ---
 

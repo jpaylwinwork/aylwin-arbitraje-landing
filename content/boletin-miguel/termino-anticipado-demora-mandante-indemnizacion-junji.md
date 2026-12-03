@@ -9,6 +9,7 @@ tema: construccion-mop
 fuente: "C.A. de Rancagua, «Geotec Ingeniería y Construcción Ltda. con Junta Nacional de Jardines Infantiles», rol 1.182-2024, sentencia de 9 de septiembre de 2026"
 pilares: ["construccion"]
 relacionados: ["obra-municipal-demora-anticipo-resolucion-contrato", "termino-anticipado-obras-impagas", "multas-garantia-fiel-cumplimiento-termino-anticipado"]
+cta_tipo: obra_publica
 draft: false
 ---
 

@@ -9,6 +9,7 @@ tema: inmobiliario-municipal
 fuente: "C.S., Tercera Sala, «Inmobiliaria y Constructora Brinker S.A. con Vallejo», rol 29032-2025"
 pilares: ["inmobiliario"]
 relacionados: ["compra-terreno-sujeta-permiso-condicion"]
+cta_tipo: urbanistico
 draft: false
 ---
 

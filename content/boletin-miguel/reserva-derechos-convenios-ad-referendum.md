@@ -9,6 +9,7 @@ tema: construccion-mop
 fuente: "C.S., Tercera Sala, «Constructora Internacional S.A. con Fisco de Chile», rol 152953-2022, sentencia de 2 de agosto de 2023"
 pilares: ["construccion"]
 relacionados: ["obras-extraordinarias-mayores-costos"]
+cta_tipo: obra_publica
 draft: false
 ---
 

@@ -9,6 +9,7 @@ tema: inmobiliario-municipal
 fuente: "C.A. de Santiago, Sexta Sala, «Reumay y otros con Vivienda Metropolitana S.A.», rol 7615-2023, sentencia de 2 de septiembre de 2026, que confirma el fallo del 14° Juzgado Civil de Santiago"
 pilares: ["inmobiliario", "construccion"]
 relacionados: ["vicios-construccion-responsabilidad-vendedor"]
+cta_tipo: inmobiliario
 draft: false
 ---
 

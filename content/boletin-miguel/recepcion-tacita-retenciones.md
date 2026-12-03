@@ -9,6 +9,7 @@ tema: construccion-mop
 fuente: "C.S., Tercera Sala, «Constructora Pehuenche con Municipalidad de Macul y Gobierno Regional Metropolitano de Santiago», rol 8040-2018, sentencia de 19 de agosto de 2019"
 pilares: ["construccion"]
 relacionados: ["cobro-estados-de-pago-retenidos"]
+cta_tipo: obra_publica
 draft: false
 ---
 

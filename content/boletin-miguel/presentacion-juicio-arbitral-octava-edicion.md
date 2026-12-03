@@ -1,5 +1,5 @@
 ---
-title: "«El Juicio Arbitral» llega a su octava edición: la presentación en el CAM Santiago"
+title: "\"El Juicio Arbitral\" llega a su octava edición: la presentación en el CAM Santiago"
 seo_title: "\"El Juicio Arbitral\", octava edición: presentación en el CAM"
 seo_description: "\"El Juicio Arbitral\", que Patricio Aylwin Azócar escribió en 1943, llega a su octava edición. Crónica de la presentación en el CAM Santiago."
 description: "La obra que Patricio Aylwin Azócar escribió como memoria de pregrado en 1943 sigue vigente ochenta años después. Crónica de su presentación en el CAM Santiago."
@@ -9,14 +9,14 @@ tema: arbitraje
 fuente: "CAM Santiago, «Octava edición del libro El Juicio Arbitral se presenta en el CAM Santiago», 26 de mayo de 2026"
 fuenteUrl: "https://www.ccs.cl/camsantiago/el-juicio-arbitral-2026/"
 imagen: "/miguel/presentacion-juicio-arbitral-cam.jpg"
-imagenAlt: "Miguel Aylwin Fernández durante la presentación de «El Juicio Arbitral» en el CAM Santiago"
+imagenAlt: "Miguel Aylwin Fernández durante la presentación de \"El Juicio Arbitral\" en el CAM Santiago"
 imagenCredito: "Miguel Aylwin Fernández en la presentación de las obras, en las dependencias del CAM Santiago. Fotografía: CAM Santiago."
 pilares: ["inmobiliario", "construccion"]
 relacionados: ["arbitro-derecho-arbitrador-mixto", "cuanto-cuesta-arbitraje-chile"]
 draft: false
 ---
 
-El martes 19 de mayo, en las dependencias del Centro de Arbitraje y Mediación de la Cámara de Comercio de Santiago, se presentó la **octava edición de «El Juicio Arbitral»**, de Patricio Aylwin Azócar, actualizada por Eduardo Picand Albónico. En el mismo acto se presentó la tercera edición de «Estudios de Arbitraje — Homenaje al Profesor Patricio Aylwin Azócar», también editada por Picand.
+El martes 19 de mayo, en las dependencias del Centro de Arbitraje y Mediación de la Cámara de Comercio de Santiago, se presentó la **octava edición de "El Juicio Arbitral"**, de Patricio Aylwin Azócar, actualizada por Eduardo Picand Albónico. En el mismo acto se presentó la tercera edición de «Estudios de Arbitraje — Homenaje al Profesor Patricio Aylwin Azócar», también editada por Picand.
 
 El lanzamiento fue organizado por la Fundación Patricio Aylwin y el CAM Santiago, con el patrocinio de la Editorial Libromar y del estudio Aylwin/Matta.
 
@@ -32,7 +32,7 @@ El panel abordó después la expansión de la arbitrabilidad, los desafíos que 
 
 ## Por qué un libro de 1943 sigue en la mesa
 
-«El Juicio Arbitral» nació como memoria de pregrado en la Universidad de Chile y se publicó por primera vez en 1943, en Editorial Nascimento. En el prólogo de esta octava edición, el profesor Cristián Maturana Miquel —consejero emérito del CAM Santiago— llama a su autor «el fundador del arbitraje en Chile, no solo por la labor desarrollada para establecer las principales normas originales sobre su regulación, sino por el aporte que ha significado su obra sobre el juicio arbitral en nuestra cultura jurídica».
+"El Juicio Arbitral" nació como memoria de pregrado en la Universidad de Chile y se publicó por primera vez en 1943, en Editorial Nascimento. En el prólogo de esta octava edición, el profesor Cristián Maturana Miquel —consejero emérito del CAM Santiago— llama a su autor «el fundador del arbitraje en Chile, no solo por la labor desarrollada para establecer las principales normas originales sobre su regulación, sino por el aporte que ha significado su obra sobre el juicio arbitral en nuestra cultura jurídica».
 
 La razón de su permanencia es prosaica: el libro trata, una por una, las cuestiones que hoy siguen decidiendo cómo termina un arbitraje. Sus capítulos cubren las fuentes del arbitraje, el compromiso y la cláusula compromisoria, el nombramiento de árbitros, la aceptación y el juramento, la competencia, las implicancias y recusaciones, la sentencia arbitral y —el punto que más consecuencias prácticas tiene para quien firma un contrato de obra— **el juicio seguido ante árbitros de derecho, arbitradores y mixtos**.
 

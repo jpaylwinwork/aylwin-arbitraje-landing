@@ -9,6 +9,7 @@ tema: licitaciones
 fuente: "Tribunal de Contratación Pública, impugnación de Construcciones y Varadero S.A. en la licitación de la Dirección de Obras Portuarias del MOP, rol 168-2026-A (2026); e impugnación de Transportes Jaime Menares Pinto E.I.R.L. en la licitación de transporte escolar de la Municipalidad de Conchalí, rol 316-2025-A"
 pilares: ["construccion"]
 relacionados: ["primeros-30-dias-conflicto"]
+cta_tipo: licitacion
 draft: false
 ---
 

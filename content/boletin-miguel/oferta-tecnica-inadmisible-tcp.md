@@ -9,6 +9,7 @@ tema: licitaciones
 fuente: "Tribunal de Contratación Pública, «Peña, Spoerer y Cía S.A. con Ilustre Municipalidad de Colina», rol 20-2025-A, sentencia de 9 de julio de 2026"
 pilares: ["construccion"]
 relacionados: ["primeros-30-dias-conflicto"]
+cta_tipo: licitacion
 draft: false
 ---
 

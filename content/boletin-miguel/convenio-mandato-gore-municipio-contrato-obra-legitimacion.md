@@ -9,6 +9,7 @@ tema: licitaciones
 fuente: "C.A. de Valparaíso, «Constructora Alvial S.A. con Ilustre Municipalidad de Papudo y Gobierno Regional de Valparaíso», rol 2.099-2024, sentencia de 4 de septiembre de 2026"
 pilares: ["construccion"]
 relacionados: ["cobro-estados-de-pago-retenidos", "mandato-contrato-a-quien-demandar", "factura-cobro-ejecutivo-pagos-terceros-calidad-obra"]
+cta_tipo: obra_publica
 draft: false
 ---
 

@@ -9,6 +9,7 @@ tema: licitaciones
 fuente: "Contraloría General de la República, dictamen N° OF172520N26, de 2026, sobre la contratación por trato directo de la asesoría a la inspección fiscal de la Concesión Planta Desaladora de Coquimbo"
 pilares: ["construccion"]
 relacionados: ["dispute-boards-chile"]
+cta_tipo: licitacion
 draft: false
 ---
 

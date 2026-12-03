@@ -9,6 +9,7 @@ tema: inmobiliario-municipal
 fuente: "C.A. de Santiago, «Sociedad Inmobiliaria Transtar SpA y otra con Municipalidad de Las Condes», rol 54-2025, sentencia de 6 de agosto de 2026"
 pilares: ["inmobiliario"]
 relacionados: ["compra-terreno-sujeta-permiso-condicion"]
+cta_tipo: urbanistico
 draft: false
 ---
 
