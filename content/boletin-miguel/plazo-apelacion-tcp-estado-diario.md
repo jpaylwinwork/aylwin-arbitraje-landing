@@ -9,6 +9,7 @@ tema: licitaciones
 fuente: "C.A. de Santiago, recurso de hecho en la causa «Scotiabank Chile con Ilustre Municipalidad de Quillota» del Tribunal de Contratación Pública, rol 900-2026, sentencia de 18 de agosto de 2026"
 pilares: ["construccion"]
 relacionados: ["primeros-30-dias-conflicto"]
+cta_tipo: licitacion
 draft: false
 ---
 

@@ -9,6 +9,7 @@ tema: inmobiliario-municipal
 fuente: "C.A. de Santiago, reclamo de ilegalidad municipal contra la Municipalidad de Santiago, rol 823-2025, sentencia de 4 de septiembre de 2026"
 pilares: ["inmobiliario"]
 relacionados: ["compra-terreno-sujeta-permiso-condicion", "primeros-30-dias-conflicto"]
+cta_tipo: urbanistico
 draft: false
 ---
 

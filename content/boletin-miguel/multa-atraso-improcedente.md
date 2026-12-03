@@ -9,6 +9,7 @@ tema: construccion-mop
 fuente: "Contraloría General de la República, dictamen N° 47.594 de 2013, sobre el contrato de Constructora Nogal Ltda. para el Retén de Carabineros de Angostura"
 pilares: ["construccion"]
 relacionados: ["obras-extraordinarias-mayores-costos"]
+cta_tipo: obra_publica
 draft: false
 ---
 

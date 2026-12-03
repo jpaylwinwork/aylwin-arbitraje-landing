@@ -9,6 +9,7 @@ tema: construccion-mop
 fuente: "C.A. de Puerto Montt, recurso de protección contra JASA S.A. y la Ilustre Municipalidad de Quellón, rol 1293-2025, sentencia de 23 de abril de 2026"
 pilares: ["construccion"]
 relacionados: ["primeros-30-dias-conflicto"]
+cta_tipo: inmobiliario
 draft: false
 ---
 

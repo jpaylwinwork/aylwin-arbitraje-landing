@@ -9,6 +9,7 @@ tema: inmobiliario-municipal
 fuente: "C.A. de Santiago, Octava Sala, «Colectiva Civil en Inversiones de Capital contra Municipalidad de Pudahuel», rol 328-2025, sentencia de 2 de septiembre de 2026"
 pilares: ["inmobiliario"]
 relacionados: ["compra-terreno-sujeta-permiso-condicion", "congelamiento-uso-suelo-no-revive-giro", "anteproyecto-loteo-rechazado-subsanacion-cambio-destino", "reclamo-ilegalidad-carta-municipal"]
+cta_tipo: urbanistico
 draft: false
 ---
 

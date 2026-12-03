@@ -9,6 +9,7 @@ tema: inmobiliario-municipal
 fuente: "C.S., Primera Sala, rol 34305-2025, sentencia de 10 de agosto de 2026"
 pilares: ["inmobiliario"]
 relacionados: ["promesa-compraventa-venta-en-verde-conflictos"]
+cta_tipo: inmobiliario
 draft: false
 ---
 

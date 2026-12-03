@@ -9,6 +9,7 @@ tema: construccion-mop
 fuente: "C.S., Tercera Sala, «Empresa Constructora Santa Elena Limitada con Municipalidad de Buin», rol 63273-2021, sentencia de 9 de mayo de 2022"
 pilares: ["construccion"]
 relacionados: ["obras-extraordinarias-mayores-costos", "compra-terreno-sujeta-permiso-condicion"]
+cta_tipo: obra_publica
 draft: false
 ---
 

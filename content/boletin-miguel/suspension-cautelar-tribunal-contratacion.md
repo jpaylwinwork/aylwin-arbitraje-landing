@@ -9,6 +9,7 @@ tema: licitaciones
 fuente: "C.A. de Santiago, «Tecnología Asfáltica S.A. con Ilustre Municipalidad de Ñuñoa», rol 1075-2025, sentencia de 4 de agosto de 2026 (en el Tribunal de Contratación Pública, rol 438-2025-A)"
 pilares: ["construccion"]
 relacionados: ["arbitraje-de-emergencia-chile"]
+cta_tipo: licitacion
 draft: false
 ---
 

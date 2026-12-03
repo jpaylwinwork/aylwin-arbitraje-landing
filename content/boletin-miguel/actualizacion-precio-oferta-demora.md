@@ -9,6 +9,7 @@ tema: garantias
 fuente: "Contraloría General de la República, dictamen N° 37.397 de 2017 (Palacio Pereira, Consorcio Cosal-Kalam SpA) y dictamen N° E64061 de 2020 (Constructora GHG S.A.)"
 pilares: ["construccion"]
 relacionados: ["cuanto-cuesta-arbitraje-chile"]
+cta_tipo: obra_publica
 draft: false
 ---
 

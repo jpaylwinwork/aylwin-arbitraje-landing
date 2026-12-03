@@ -9,6 +9,7 @@ tema: licitaciones
 fuente: "Contraloría General de la República, dictamen N° OF172526N26, de 2026, sobre las bases de licitación de un servicio del Fondo Nacional de Salud (FONASA)"
 pilares: ["construccion"]
 relacionados: ["primeros-30-dias-conflicto"]
+cta_tipo: licitacion
 draft: false
 ---
 

@@ -9,6 +9,7 @@ tema: inmobiliario-municipal
 fuente: "C.A. de Valparaíso, «iCity SpA (ex Citelum Chile SpA) con Ilustre Municipalidad de San Felipe», rol 162-2025, sentencia de 14 de agosto de 2026"
 pilares: ["construccion"]
 relacionados: ["cobro-estados-de-pago-retenidos", "primeros-30-dias-conflicto"]
+cta_tipo: urbanistico
 draft: false
 ---
 
