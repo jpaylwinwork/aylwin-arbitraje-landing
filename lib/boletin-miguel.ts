@@ -29,9 +29,10 @@ export { TEMA_LABEL, TEMAS, type TemaBoletin } from "./boletin-temas";
 // "arbitraje": su texto del manual depende entero del marcador [DURACIÓN] (cuánto
 // dura la primera conversación), decisión pendiente de MAF. En los otros tres se
 // omitió solo esa frase. Un valor desconocido se ignora y la entrada cierra con
-// el bloque genérico.
-export type CtaTipo = "inmobiliario" | "obra_publica" | "licitacion" | "urbanistico";
-const CTA_TIPOS: readonly CtaTipo[] = ["inmobiliario", "obra_publica", "licitacion", "urbanistico"];
+// el bloque genérico. "general" es para notas cuya materia no calza con ninguna
+// pregunta temática pero que traen mensaje de WhatsApp propio.
+export type CtaTipo = "inmobiliario" | "obra_publica" | "licitacion" | "urbanistico" | "general";
+const CTA_TIPOS: readonly CtaTipo[] = ["inmobiliario", "obra_publica", "licitacion", "urbanistico", "general"];
 
 // Límites que Google respeta antes de cortar el texto en los resultados.
 const MAX_SEO_TITLE = 60;

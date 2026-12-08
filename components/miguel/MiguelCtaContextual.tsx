@@ -30,6 +30,11 @@ const TEXTOS: Record<CtaTipo, { pregunta: string; texto: string }> = {
     pregunta: "¿La municipalidad dictó un acto que afecta su proyecto?",
     texto: "El plazo para reclamar corre desde ya: revisemos su caso.",
   },
+  // El bloque genérico, de usted y con WhatsApp.
+  general: {
+    pregunta: "¿Tiene un conflicto en curso?",
+    texto: "Revisemos su situación antes de decidir qué hacer.",
+  },
 };
 
 export default function MiguelCtaContextual({
