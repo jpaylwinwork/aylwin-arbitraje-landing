@@ -8,7 +8,7 @@ categoria: Jurisprudencia
 tema: arbitraje
 fuente: "C.A. de Santiago, contienda de competencia en «Fondo de Inversión Larraín Vial Facturas contra La Cruz Inmobiliaria y Constructora S.A.», rol 17.837-2025, resolución de 25 de noviembre de 2026"
 pilares: ["inmobiliario"]
-relacionados: ["arbitro-derecho-arbitrador-mixto", "queja-contra-laudo-cam-no-es-apelacion-cs", "promesa-inmobiliaria-clausulas-abusivas-336-uf"]
+relacionados: ["arbitro-derecho-arbitrador-mixto", "queja-contra-laudo-cam-no-es-apelacion-cs", "promesa-inmobiliaria-clausulas-abusivas-336-uf", "arbitro-mixto-arbitrador-apelacion"]
 cta_tipo: general
 whatsapp_mensaje: "Hola Miguel, leí su análisis sobre cláusula arbitral frente a una reorganización judicial en miguelaylwin.cl y quisiera evaluar un caso."
 draft: false

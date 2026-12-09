@@ -1,14 +1,14 @@
 ---
 title: "Pagó transferencias a su proveedor, pero no dicen a qué factura: en el juicio ejecutivo no cuentan como pago"
-seo_title: "Juicio ejecutivo: transferencias sin imputar no son pago"
-seo_description: "Transferencias de un tercero, anteriores a la factura y sin detalle, no prueban el pago: la Corte de Concepción mantuvo el cobro ejecutivo."
+seo_title: "Cobro de factura: pago de tercero y calidad de obra [CA]"
+seo_description: "Transferencias de un tercero previas a la factura y sin detalle no prueban el pago; los defectos de obra se discuten en juicio ordinario, no ejecutivo."
 description: "La Corte de Concepción rechazó la excepción de pago de una constructora e inmobiliaria: las transferencias eran de un tercero, anteriores a la factura y sin detalle. Su reclamo por la calidad de la obra quedó para otro juicio."
 date: "2026-10-21"
 categoria: Jurisprudencia
 tema: garantias
 fuente: "C.A. de Concepción, «Comercializadora y Distribuidora MOCAT Limitada con Constructora e Inmobiliaria GF Chile Limitada», rol 2.483-2025, sentencia de 23 de septiembre de 2026"
 pilares: ["construccion"]
-relacionados: ["cobro-estados-de-pago-retenidos", "convenio-mandato-gore-municipio-contrato-obra-legitimacion"]
+relacionados: ["cobro-estados-de-pago-retenidos", "convenio-mandato-gore-municipio-contrato-obra-legitimacion", "garantia-municipal-reclamo-o-juicio"]
 draft: false
 ---
 

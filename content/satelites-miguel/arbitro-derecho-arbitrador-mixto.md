@@ -1,7 +1,8 @@
 ---
 slug: arbitro-derecho-arbitrador-mixto
 title: "Árbitro de derecho, arbitrador o mixto: cuál conviene"
-metaDescription: "Diferencias prácticas entre árbitro de derecho, arbitrador y mixto en Chile, y qué se gana y se pierde con cada uno."
+seo_title: "Árbitro de derecho, arbitrador o mixto: riesgos [2026]"
+metaDescription: "Diferencias entre árbitro de derecho, arbitrador y mixto en Chile: qué recursos se pierden en cada modalidad y qué cuidar al redactar la cláusula."
 keyword: "árbitro mixto Chile"
 pilares: ["inmobiliario", "construccion"]
 jurisprudencia: ["arbitro-mixto-arbitrador-apelacion", "clausula-penal-5190-uf-inmobiliaria", "extension-plazo-epc-planta-solar"]

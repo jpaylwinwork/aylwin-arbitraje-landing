@@ -1,7 +1,7 @@
 ---
 title: "El plazo para apelar ante el Tribunal de Contratación Pública corre aunque nadie le avise directamente"
-seo_title: "Plazo ante el Tribunal de Contratación Pública"
-seo_description: "Notificada por el estado diario, la municipalidad apeló 22 días hábiles después y llegó tarde: el plazo ante el Tribunal de Contratación Pública ya corría."
+seo_title: "Plazo de apelación en el TCP: cómputo del estado diario"
+seo_description: "Un error en el cómputo del plazo de apelación ante el Tribunal de Contratación Pública deja firme el fallo. Vea el criterio sobre el estado diario."
 description: "22 días hábiles después de notificada por el estado diario, una apelación llegó tarde, aunque la parte recién entonces se dio por \"enterada\"."
 date: "2026-09-30"
 categoria: Jurisprudencia
@@ -15,7 +15,7 @@ draft: false
 
 ## La resolución que pasó sin que nadie la viera a tiempo
 
-Su empresa tiene una causa activa ante el Tribunal de Contratación Pública, o tramita el cumplimiento de un acuerdo con un organismo público. El tribunal dicta una resolución y la incorpora al estado diario, como corresponde a los trámites intermedios. Nadie en su equipo la revisa ese día. Semanas después, alguien se entera al comparecer por otro trámite y, creyendo que el plazo recién empieza a correr, presenta reposición y apelación. La otra parte alega que ya es tarde, el Tribunal igual acoge esa apelación tardía, y termina siendo la Corte de Apelaciones la que tiene que corregirlo.
+Su empresa tiene una causa activa ante el Tribunal de Contratación Pública, o tramita el cumplimiento de un acuerdo con un organismo público. El tribunal dicta una resolución y la incorpora al estado diario, como corresponde a los trámites intermedios. Nadie en su equipo la revisa ese día. Semanas después, alguien se entera al comparecer por otro trámite y, creyendo que el plazo recién empieza a correr, presenta reposición y apelación. La otra parte alega que ya es tarde, el Tribunal igual acoge esa apelación tardía, y termina siendo la Corte de Apelaciones la que tiene que corregirlo. Si tiene hoy un plazo corriendo ante ese tribunal, [revisémoslo antes de que venza](/contacto).
 
 ## Lo que resolvió el caso
 

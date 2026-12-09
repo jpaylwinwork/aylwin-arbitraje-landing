@@ -1,7 +1,8 @@
 ---
 slug: cuanto-cuesta-arbitraje-chile
 title: "Cuánto cuesta y cuánto dura un arbitraje en Chile"
-metaDescription: "Componentes del costo de un arbitraje inmobiliario o de construcción, plazos reales y cómo se decide la condena en costas."
+seo_title: "Cuánto cuesta un arbitraje en Chile: costos y plazos [2026]"
+metaDescription: "Qué compone el costo de un arbitraje CAM en Chile: honorarios del árbitro según cuantía, abogados y peritajes, plazos reales y condena en costas."
 keyword: "cuánto cuesta un arbitraje en Chile"
 pilares: ["inmobiliario", "construccion"]
 ---

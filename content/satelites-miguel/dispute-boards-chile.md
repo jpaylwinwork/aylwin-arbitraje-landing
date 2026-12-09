@@ -1,10 +1,13 @@
 ---
 slug: dispute-boards-chile
 title: "Dispute Boards en Chile: qué son y cuándo instalarlos"
-metaDescription: "Qué es un Dispute Board, qué modalidades existen, cuánto cuestan y en qué proyectos se justifica instalarlo."
+seo_title: "Dispute Boards en Chile: cómo funcionan y cuánto cuestan"
+metaDescription: "Guía práctica de Dispute Boards en contratos de construcción en Chile: modalidades DRB, DAB y CDB, costos, plazos y cuándo conviene instalarlo."
 keyword: "dispute boards Chile"
 pilares: ["construccion"]
 ---
+
+> **En resumen.** Costo: honorarios de los miembros del panel y sus visitas, que se pagan aunque no haya conflicto. Plazos: las recomendaciones de un DRB se vuelven vinculantes a los 15 días si no se impugnan en arbitraje; las decisiones de un DAB obligan desde que se reciben, con 15 días para objetarlas. Se justifica en obras de plazo largo y cuantía alta. [Consultar por un proyecto →](/contacto)
 
 Un Dispute Board es un panel de expertos independientes constituido al inicio del contrato, que acompaña la obra y resuelve las discrepancias a medida que aparecen. Su ventaja no es jurídica sino temporal: resuelve mientras la obra todavía puede corregir el rumbo.
 
