@@ -6,18 +6,21 @@ import MiguelCierreCta from "@/components/miguel/MiguelCierreCta";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/quien-soy" },
-  title: "Miguel Aylwin Fernández — Abogado de arbitraje",
+  title: "Miguel Aylwin Fernández | Socio Aylwin Matta Abogados",
   description:
-    "Abogado en conflictos de contratos inmobiliarios, de construcción e infraestructura, en arbitraje y en sede judicial. Socio de Aylwin Matta.",
+    "Abogado litigante y socio en Aylwin Matta Abogados, LL.M. U. de Melbourne. Especialista en arbitraje inmobiliario, construcción y obras públicas.",
 };
 
-// sameAs left empty until MAF supplies the real LinkedIn/ficha-profesional URLs —
-// schema.org validity matters more here than a placeholder string that isn't a real URL.
+// Perfiles que identifican a la misma persona. Falta Best Lawyers: no hay URL
+// de perfil individual, y una URL de búsqueda no identifica a nadie.
 const schema = personSchema({
   name: "Miguel Aylwin Fernández",
   jobTitle: "Abogado",
   worksForUrl: "https://aylwin.cl",
-  sameAs: [],
+  sameAs: [
+    "https://www.linkedin.com/in/miguel-aylwin-fernandez/",
+    "https://aylwin.cl/equipo/miguel-patricio-aylwin-fernandez/",
+  ],
 });
 
 export default function QuienSoy() {
@@ -45,6 +48,12 @@ export default function QuienSoy() {
         Soy abogado. Trabajo en conflictos de contratos inmobiliarios, de construcción e
         infraestructura, en arbitraje y en sede judicial, representando indistintamente a
         mandantes y a contratistas, a inmobiliarias y a quienes reclaman contra ellas.
+      </p>
+
+      <p>
+        <Link href="/contacto" className="miguel-btn">
+          Conversemos sobre tu caso
+        </Link>
       </p>
 
       <p>

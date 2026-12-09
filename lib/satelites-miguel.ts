@@ -10,6 +10,8 @@ export type Pilar = "inmobiliario" | "construccion";
 export type Satelite = {
   slug: string;
   title: string;
+  // <title> para Google, separado del H1. Si falta, se usa title.
+  seoTitle?: string;
   metaDescription: string;
   keyword: string;
   pilares: Pilar[];
@@ -35,6 +37,7 @@ export function getSatelite(slug: string): Satelite | null {
   return {
     slug,
     title: data.title ?? slug,
+    seoTitle: typeof data.seo_title === "string" && data.seo_title.trim() ? data.seo_title.trim() : undefined,
     metaDescription: data.metaDescription ?? "",
     keyword: data.keyword ?? "",
     pilares: (data.pilares ?? []) as Pilar[],

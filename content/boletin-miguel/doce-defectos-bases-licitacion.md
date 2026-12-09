@@ -1,14 +1,14 @@
 ---
 title: "Doce defectos en unas bases de licitación pública, uno por uno"
-seo_title: "Doce defectos en unas bases de licitación pública"
-seo_description: "Contraloría devolvió unas bases de FONASA con doce observaciones, del puntaje al plazo de pago: una lista útil para revisar bases antes de ofertar."
+seo_title: "12 defectos en bases de licitación que objetó Contraloría"
+seo_description: "Checklist con los 12 defectos por los que Contraloría devolvió unas bases de licitación de FONASA. Revíselos antes de ofertar o impugnar."
 description: "Contraloría rechazó de plano las bases de un servicio de FONASA por fallas que van desde el plazo de pago de facturas hasta la vigencia de las uniones temporales de proveedores — una lista útil para revisar las suyas antes de ofertar."
 date: "2026-09-16"
 categoria: Jurisprudencia
 tema: licitaciones
 fuente: "Contraloría General de la República, dictamen N° OF172526N26, de 2026, sobre las bases de licitación de un servicio del Fondo Nacional de Salud (FONASA)"
 pilares: ["construccion"]
-relacionados: ["primeros-30-dias-conflicto"]
+relacionados: ["primeros-30-dias-conflicto", "puntajes-fuera-de-bases-adjudicacion-ilegal-tcp"]
 cta_tipo: licitacion
 draft: false
 ---

@@ -28,7 +28,7 @@ export async function generateMetadata({
   if (!data) return {};
   return {
     alternates: { canonical: `/${satelite}` },
-    title: data.title,
+    title: data.seoTitle ?? data.title,
     description: data.metaDescription,
   };
 }
